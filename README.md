@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://devwithcoffee.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=818CF8&center=true&vCenter=true&width=620&lines=Senior+Software+Engineer+%40+BIK+(YC+S20);Real-time+infrastructure+%C2%B7+WebRTC+%C2%B7+Meta+APIs;Event+pipelines+at+millions+of+events;I+build+free+dev+tools+at+devwithcoffee.com" alt="Senior Software Engineer at BIK" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=818CF8&center=true&vCenter=true&width=620&lines=Software+Engineer+in+Bengaluru;Speaker+at+React+Summit+and+WeAreDevelopers+India;Real-time+infrastructure+%C2%B7+WebRTC+%C2%B7+event+pipelines;I+build+things+at+devwithcoffee.com" alt="Software Engineer in Bengaluru" />
   </a>
 </p>
 
@@ -22,9 +22,11 @@ I build the unglamorous infrastructure underneath products people actually use �
 real-time calling, event pipelines, and the analytics that tell a business
 whether any of it worked.
 
-- 🔭 **Senior Software Engineer** at **[BIK](https://bik.ai)** (Y Combinator S20)
+- 🔭 **Software Engineer** at **BBY Services India LLP**. Before that, Senior Software Engineer at **[BIK](https://bik.ai)** (Y Combinator S20)
 
-- 📡 Shipped **real-time WhatsApp calling** on WebRTC + Meta APIs — persistent
+- 🎤 Spoke on React performance at **React Summit 2026** and **WeAreDevelopers India** · [talks](https://devwithcoffee.com/speaking)
+
+- 📡 At BIK, shipped **real-time WhatsApp calling** on WebRTC + Meta APIs — persistent
   permissions, low-latency call controls, session-resilient state sync
 
 - 📊 Architected analytics pipelines capturing **millions of events**, driving
@@ -52,7 +54,6 @@ Browser-only. No signup, no ads, and no request carrying your data anywhere.
 
 | Tool | What it does |
 |---|---|
-| **[WhatsApp Webhook Inspector](https://devwithcoffee.com/tools/whatsapp-webhook-payload-inspector)** | Flattens Meta's four-level Cloud API payload and explains the error codes — including 131047 and the 24-hour window |
 | **[Cron Expression Explainer](https://devwithcoffee.com/tools/cron-expression-explainer)** | Plain English + next 10 fire times, your timezone or UTC. Handles the day-of-month/day-of-week OR rule everyone misreads |
 | **[JWT Decoder](https://devwithcoffee.com/tools/jwt-decoder)** | Offline decode, every claim explained. Deliberately no signing-secret box |
 | **[In-Hand Salary Calculator](https://devwithcoffee.com/tools/in-hand-salary-calculator-india)** | India FY 2026-27, new vs old regime side by side, EPF and gratuity included |
@@ -60,7 +61,10 @@ Browser-only. No signup, no ads, and no request carrying your data anywhere.
 
 ## 🚢 Shipped
 
-- **[Spam Shield](https://play.google.com/store/apps/details?id=com.devwithcoffee.spamshield)** — privacy-first Android call blocker on the Play Store. Kotlin `CallScreeningService`, sub-100ms interception, fully offline, zero data collection
+- **[Match Night](https://matchnight.devwithcoffee.com)** — make a Mr & Mrs hen party game, send the partner one link for their secret answers, then play it as a show on the night
+- **[Yapped](https://yapped.devwithcoffee.com)** — WhatsApp Wrapped for any chat, worked out entirely in your browser
+- **[whyslow](https://github.com/himanshuSri24/whyslow)** — reads a React Profiler export and says in plain words what re-rendered and why
+- **[Spam Shield](https://github.com/himanshuSri24/spam-shield)** — open-source, privacy-first Android call blocker. Kotlin `CallScreeningService`, sub-100ms interception, fully offline, zero data collection
 - **[Tidybox](https://tidybox.devwithcoffee.com)** — AI email triage for Gmail. Classifies the whole inbox, labels it, archives the noise, writes a daily briefing
 - **Second Brain for YouTube** — Chrome extension for transcript extraction and semantic summarisation at zero API cost. Featured on Product Hunt
 
